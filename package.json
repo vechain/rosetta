@@ -46,7 +46,7 @@
     "koa-bodyparser": "^4.4.1",
     "log4js": "^6.9.1",
     "thor-devkit": "^2.2.0",
-    "ws": "^7.5.10"
+    "ws": "^7.5.14"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",
